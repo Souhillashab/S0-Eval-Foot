@@ -11,7 +11,7 @@ public class Equipe   // Q1
     private readonly List<Joueur> _joueurs;   // Q11
 
     // Constructeur par défaut : c'est lui qui crée la liste (sans lui, _joueurs vaudrait null).
-    // Kahoot Q3 — new Equipe().Nom vaut "Sans nom".
+    // Kahoot Q3
     public Equipe()
     {
         _nom = "Sans nom";   // Q3
@@ -28,7 +28,7 @@ public class Equipe   // Q1
     }
 
     // Propriétés en lecture seule (un get, pas de set) : on observe l'objet sans pouvoir le casser.
-    // Kahoot Q2 —
+    // Kahoot Q2 
     public string Nom { get { return _nom; } }   // Q2
     public string Devise { get { return _devise; } }
 
