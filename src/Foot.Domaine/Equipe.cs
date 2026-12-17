@@ -20,7 +20,7 @@ public class Equipe   // Q1
     }
 
     // « : this() » appelle d'abord le constructeur par défaut : la liste existe déjà ici.
-    // Kahoot Q4 — : this() appelle d'abord le constructeur par défaut.
+    // Kahoot Q4 
     public Equipe(string nom, string devise) : this()   // Q4
     {
         _nom = nom;
