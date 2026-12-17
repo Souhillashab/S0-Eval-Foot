@@ -7,7 +7,7 @@ new Joueur("Mohamed", 10, nantes);
 new Joueur("Simon", 27, nantes);
 
 // 2. Deux variables, UN SEUL objet : la variable contient une RÉFÉRENCE (comme un pointeur en C).
-// Kahoot Q5 — memeEquipe et nantes désignent le même objet.
+// Kahoot Q5
 Equipe memeEquipe = nantes;                                                    // 🔴 regarder nantes et memeEquipe   // Q5
 new Joueur("Pallois", 4, memeEquipe);
 Console.WriteLine($"nantes a {nantes.Joueurs.Count} joueurs");                 // 4 : on a ajouté via l'autre variable
