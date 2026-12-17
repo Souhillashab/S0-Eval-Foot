@@ -40,7 +40,7 @@ public class Equipe   // Q1
     // internal : seul le projet Foot.Domaine peut l'appeler.
     // La seule porte d'entrée dans l'équipe est donc le constructeur de Joueur.
     // Kahoot Q7 — internal : Foot.Tests ne peut pas appeler AjouterJoueur (CS0122).
-    internal void AjouterJoueur(Joueur joueur)   // Q7
+    internal void AjouterJoueur(Joueur joueur)   // Q
     {
         foreach (Joueur deja in _joueurs)
         {
