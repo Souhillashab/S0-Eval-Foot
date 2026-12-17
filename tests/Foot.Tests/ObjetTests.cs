@@ -45,7 +45,7 @@ public class ObjetTests
     {
         var nantes = new Equipe("FC Nantes", "Le jeu à la nantaise");
 
-        string texte = nantes.ToString();
+        string texte = nantes.ToString();   // Q20
 
         Assert.Equal("FC Nantes « Le jeu à la nantaise » (0 joueurs)", texte);
     }
