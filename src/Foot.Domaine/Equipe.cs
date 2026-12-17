@@ -29,7 +29,7 @@ public class Equipe   // Q1
 
     // Propriétés en lecture seule (un get, pas de set) : on observe l'objet sans pouvoir le casser.
     // Kahoot Q2 — nantes.Nom = "PSG"; ne compile pas (CS0200) : Nom est en lecture seule.
-    public string Nom { get { return _nom; } }
+    public string Nom { get { return _nom; } }   // Q2
     public string Devise { get { return _devise; } }
 
     // On donne la liste sous la forme IReadOnlyList : on peut la lire et la parcourir, pas y ajouter.
