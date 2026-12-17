@@ -2,7 +2,7 @@ namespace Foot.Domaine;
 
 // Une équipe et ses joueurs : relation 1 → *, navigable dans les deux sens (binavigable).
 // Kahoot Q1 — Equipe est une CLASSE (le plan) ; chaque new Equipe(…) crée un OBJET (une instance).
-public class Equipe
+public class Equipe   // Q1
 {
     // Champs privés : l'état de l'objet. Personne, hors de la classe, ne peut les modifier directement.
     // Kahoot Q11 — private : seul le code de la classe Equipe peut utiliser _joueurs.
